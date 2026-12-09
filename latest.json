@@ -1,1 +1,6 @@
-{"version": "0.11.27-test1", "apk": "https://github.com/vyrn-dev/hamsoun-app/releases/download/v0.11.27-test1/hamsoon-0.11.27-test1.apk", "min": "0.9.4", "notes": "هامسون 0.11.27-test1 — نسخة مرحلية للتجربة"}
+{
+  "version": "0.11.27",
+  "apk": "https://github.com/vyrn-dev/hamsoun-app/releases/download/v0.11.27-test1/hamsoon-0.11.27-test1.apk",
+  "min": "0.9.4",
+  "notes": "هامسون 0.11.27 — نسخة مرحلية للتجربة (بناء 0.11.27-test1)"
+}
