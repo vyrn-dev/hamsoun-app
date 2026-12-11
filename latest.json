@@ -1,1 +1,7 @@
-{"version": "0.11.35", "apk": "https://github.com/vyrn-dev/hamsoun-app/releases/download/v0.11.35/hamsoon-0.11.35.apk", "sha256": "7d7eaaec6df4fd9e79247c6d5d21eace61f35b368242d55cf5b511971c6e44d6", "min": "0.11.28", "notes": "هامسون 0.11.35 — فلاتر المحادثات: الكل، دردشات، مجموعات، قنوات مع مجلداتك الخاصة، حذف صف القصص، الإيموجي المخصص وحده يظهر كبيراً، حركة إرسال الرسائل، إصلاحات صورة المجموعة وغلاف القناة"}
+{
+  "version": "0.11.38",
+  "apk": "https://github.com/vyrn-dev/hamsoun-app/releases/download/v0.11.38/hamsoon-0.11.38.apk",
+  "sha256": "4906fe8d4700a185853b3f15adb401a267953c11354f7a8f99347ee9ce8512cd",
+  "min": "0.11.38",
+  "notes": "الإصدار 0.11.38 لاختبار التحديث من داخل هامسون."
+}
