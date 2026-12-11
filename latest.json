@@ -2,6 +2,6 @@
   "version": "0.11.38",
   "apk": "https://github.com/vyrn-dev/hamsoun-app/releases/download/v0.11.38/hamsoon-0.11.38.apk",
   "sha256": "4906fe8d4700a185853b3f15adb401a267953c11354f7a8f99347ee9ce8512cd",
-  "min": "0.11.38",
+  "min": "0.11.28",
   "notes": "الإصدار 0.11.38 لاختبار التحديث من داخل هامسون."
 }
